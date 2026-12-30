@@ -1,6 +1,10 @@
-import { registerWebModule, NativeModule } from 'expo';
+import { NativeModule, registerWebModule } from 'expo';
 
-// ExpoEmbeddedPhotoPickerModule is not available on the web platform.
-class ExpoEmbeddedPhotoPickerModule extends NativeModule<{}> {}
+// Browsers have no embedded photo picker.
+class ExpoEmbeddedPhotoPickerModule extends NativeModule {
+  isAvailable(): boolean {
+    return false;
+  }
+}
 
-export default registerWebModule(ExpoEmbeddedPhotoPickerModule, 'ExpoEmbeddedPhotoPickerModule');
+export default registerWebModule(ExpoEmbeddedPhotoPickerModule, 'ExpoEmbeddedPhotoPicker');
