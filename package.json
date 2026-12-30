@@ -17,13 +17,22 @@
     "react-native",
     "expo",
     "expo-embedded-photo-picker",
-    "ExpoEmbeddedPhotoPicker"
+    "ExpoEmbeddedPhotoPicker",
+    "expo-module",
+    "photo-picker",
+    "image-picker",
+    "embedded-photo-picker",
+    "PhotosPicker",
+    "gallery",
+    "media-picker",
+    "no-permission",
+    "privacy"
   ],
   "repository": "https://github.com/Amir9eng/expo-embedded-photo-picker",
   "bugs": {
     "url": "https://github.com/Amir9eng/expo-embedded-photo-picker/issues"
   },
-  "author": "Amir9eng <57006331+Amir9eng@users.noreply.github.com> (https://github.com/Amir9eng)",
+  "author": "amirmukhtar (https://github.com/Amir9eng)",
   "license": "MIT",
   "homepage": "https://github.com/Amir9eng/expo-embedded-photo-picker#readme",
   "dependencies": {},
