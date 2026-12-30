@@ -1,0 +1,14 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "expo-embedded-photo-picker": [
+        "../src/index.ts"
+      ],
+      "expo-embedded-photo-picker/*": [
+        "../src/*"
+      ]
+    }
+  }
+}
